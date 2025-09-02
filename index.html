@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Soft Skills & Communication Strengths</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #f6d365, #fda085);
+      color: #333;
+    }
+
+    header {
+      background: #ff6f61;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 1.8rem;
+      font-weight: bold;
+      letter-spacing: 1px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    }
+
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+      transition: transform 0.3s, box-shadow 0.3s;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 20px rgba(0,0,0,0.25);
+    }
+
+    .card h3 {
+      color: #ff6f61;
+      margin-bottom: 15px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+
+    .btn {
+      background: linear-gradient(45deg, #ff6f61, #ff9966);
+      color: white;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+
+    .btn:hover {
+      background: linear-gradient(45deg, #e65c50, #ff7f50);
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      background: #333;
+      color: #eee;
+      font-size: 0.9rem;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    🌟 Soft Skills & Communication Strengths 🌟
+  </header>
+
+  <main>
+    <div class="card">
+      <h3>Active Listening</h3>
+      <p>Paying full attention, understanding, and responding thoughtfully to others during conversations.</p>
+      <button class="btn" onclick="showMessage('Active Listening helps build trust and stronger relationships!')">Learn More</button>
+    </div>
+
+    <div class="card">
+      <h3>Empathy</h3>
+      <p>Understanding others' emotions and perspectives to connect on a deeper level.</p>
+      <button class="btn" onclick="showMessage('Empathy creates harmony and makes communication meaningful!')">Learn More</button>
+    </div>
+
+    <div class="card">
+      <h3>Clarity & Confidence</h3>
+      <p>Expressing ideas clearly and confidently without hesitation or confusion.</p>
+      <button class="btn" onclick="showMessage('Clarity ensures your message is impactful and understood!')">Learn More</button>
+    </div>
+
+    <div class="card">
+      <h3>Team Collaboration</h3>
+      <p>Working effectively with others, respecting ideas, and building solutions together.</p>
+      <button class="btn" onclick="showMessage('Collaboration is the foundation of successful teamwork!')">Learn More</button>
+    </div>
+
+    <div class="card">
+      <h3>Adaptability</h3>
+      <p>Adjusting your communication style based on the audience, situation, or challenge.</p>
+      <button class="btn" onclick="showMessage('Adaptability makes you flexible and solution-oriented!')">Learn More</button>
+    </div>
+  </main>
+
+  <footer>
+    © 2025 Soft Skills & Communication Strengths | Built with HTML, CSS & JS
+  </footer>
+
+  <script>
+    function showMessage(message) {
+      alert(message);
+    }
+  </script>
+</body>
+</html>
